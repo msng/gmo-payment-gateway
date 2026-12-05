@@ -101,12 +101,12 @@ abstract class Api
     }
 
     /**
-     * @param Request $request
+     * @param Request|null $request
      * @param array $options
      * @return ResponseCollection|Response
      * @throws GuzzleException
      */
-    public function send(Request $request = null, array $options = [])
+    public function send(?Request $request = null, array $options = [])
     {
         if (!$request) {
             $request = $this->request;
